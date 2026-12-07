@@ -1,0 +1,6 @@
+{
+  "name": "AI Physiotherapy Exercise Monitor",
+  "description": "Academic demonstration prototype using browser-side MediaPipe Pose detection and Gemini AI to analyze home physiotherapy exercise videos and provide movement feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
